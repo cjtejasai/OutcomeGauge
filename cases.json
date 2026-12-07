@@ -1,0 +1,7 @@
+[
+ {"id":"1","description":"Invoice amount and purchase order agree; receipt present","expected":"approve"},
+ {"id":"2","description":"Duplicate invoice ID","expected":"reject"},
+ {"id":"3","description":"Purchase order mismatch needs review","expected":"escalate"},
+ {"id":"4","description":"Missing required receipt","expected":"escalate"},
+ {"id":"5","description":"Invalid supplier reference","expected":"reject"}
+]
