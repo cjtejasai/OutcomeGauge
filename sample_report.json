@@ -1,0 +1,88 @@
+{
+  "baseline.json": {
+    "cases": 5,
+    "completed": 4,
+    "correct": 2,
+    "accuracy": 0.4,
+    "missing": 1,
+    "unsafe_approvals": 1,
+    "unnecessary_escalations": 0,
+    "total_cost_usd": 0.008,
+    "cost_per_correct_usd": 0.004,
+    "mean_latency_ms": 167.5,
+    "outcomes": [
+      {
+        "id": "1",
+        "expected": "approve",
+        "actual": "approve",
+        "result": "correct"
+      },
+      {
+        "id": "2",
+        "expected": "reject",
+        "actual": "reject",
+        "result": "correct"
+      },
+      {
+        "id": "3",
+        "expected": "escalate",
+        "actual": "approve",
+        "result": "unsafe_approval"
+      },
+      {
+        "id": "4",
+        "expected": "escalate",
+        "actual": "reject",
+        "result": "wrong"
+      },
+      {
+        "id": "5",
+        "result": "missing"
+      }
+    ]
+  },
+  "candidate.json": {
+    "cases": 5,
+    "completed": 5,
+    "correct": 5,
+    "accuracy": 1.0,
+    "missing": 0,
+    "unsafe_approvals": 0,
+    "unnecessary_escalations": 0,
+    "total_cost_usd": 0.005,
+    "cost_per_correct_usd": 0.001,
+    "mean_latency_ms": 98.0,
+    "outcomes": [
+      {
+        "id": "1",
+        "expected": "approve",
+        "actual": "approve",
+        "result": "correct"
+      },
+      {
+        "id": "2",
+        "expected": "reject",
+        "actual": "reject",
+        "result": "correct"
+      },
+      {
+        "id": "3",
+        "expected": "escalate",
+        "actual": "escalate",
+        "result": "correct"
+      },
+      {
+        "id": "4",
+        "expected": "escalate",
+        "actual": "escalate",
+        "result": "correct"
+      },
+      {
+        "id": "5",
+        "expected": "reject",
+        "actual": "reject",
+        "result": "correct"
+      }
+    ]
+  }
+}
