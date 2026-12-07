@@ -1,0 +1,6 @@
+[
+ {"id":"1","decision":"approve","cost_usd":0.002,"latency_ms":160},
+ {"id":"2","decision":"reject","cost_usd":0.002,"latency_ms":170},
+ {"id":"3","decision":"approve","cost_usd":0.002,"latency_ms":160},
+ {"id":"4","decision":"reject","cost_usd":0.002,"latency_ms":180}
+]
